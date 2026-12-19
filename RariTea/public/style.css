@@ -1,0 +1,9 @@
+@font-face{font-family:J;src:url(assets/jersey10.ttf)}
+*{box-sizing:border-box}body{margin:0;color:#fff8ee;font:26px J,sans-serif;background:#462077 url(assets/bay.png) center/100% 100% fixed no-repeat;text-align:center;display:grid;place-items:center;min-height:100dvh}
+main{width:min(94vw,480px);padding:20px 0}
+h1{font:normal clamp(76px,18vw,132px)/.9 J;margin:0;color:#fff4d9;-webkit-text-stroke:3px #260e39;text-shadow:0 6px #381848,0 9px #210f2c}h1 span{color:#ffa6d4}
+small{color:#ffe078;text-shadow:2px 2px #290f44,-2px -2px #290f44;letter-spacing:3px}
+section{padding:26px;background:#271444f7;border:4px solid #d998ed;box-shadow:0 0 0 5px #221230,0 8px #221230;border-radius:12px;margin:26px 8px 0}
+button,input{display:block;width:100%;padding:12px;font:28px J,sans-serif;border:3px solid #160c29;border-radius:7px;margin:10px 0;background:#ff92c4;color:#2b1036;box-shadow:inset 0 -4px #ca598b, inset 0 3px #ffc9eb;cursor:pointer}input{background:#fffbf3;box-shadow:none;cursor:text}
+button:hover{filter:brightness(1.08)}button:active{transform:translateY(2px)}h2{font-weight:400;margin:14px 0;line-height:1.05}
+p{color:#e4c6fa;margin:8px 0 16px;font-size:22px}strong{font-weight:400;color:#ffdb75}button.alt{background:#503370;color:white;box-shadow:inset 0 -4px #372052}
